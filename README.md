@@ -1,13 +1,8 @@
-# Meme Desktop — Login & Registration System
-
-**Laboratory Examination · UI/UX Design + PHP Web Scripting**
-**Student:** Jenny Aredondua
-
 A Login and Registration System designed in Figma and built with PHP, HTML, CSS and JavaScript.
 
 ---
 
-## 🎨 Figma Design
+## Figma Design
 
 **Figma link:** https://www.figma.com/design/pJnTAxL5xjJk344lybyZcn
 
@@ -27,13 +22,13 @@ The design includes the **Login Page** and the **Registration Page**.
 
 ---
 
-## 🎬 Screen Recording
+## Screen Recording
 
-▶ [`docs/demo/demo-recording.mp4`](docs/demo/demo-recording.mp4)
+[`docs/demo/demo-recording.mp4`](docs/demo/demo-recording.mp4)
 
 ---
 
-## ✅ Features & Validation
+## Features & Validation
 
 ### Registration page (`register.php`)
 | Field | Validation |
@@ -68,7 +63,7 @@ The design includes the **Login Page** and the **Registration Page**.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Aredondua_Jenny_LabExam/
@@ -97,7 +92,7 @@ User accounts are saved in `data/users.json`, so **no database setup is needed**
 
 ---
 
-## ▶ How to Run Locally
+## How to Run Locally
 
 You need **PHP** on your computer. The easiest way on Windows is **XAMPP**, which installs PHP for you.
 
@@ -133,7 +128,7 @@ You need **PHP** on your computer. The easiest way on Windows is **XAMPP**, whic
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 | Login | Registration |
 |---|---|
